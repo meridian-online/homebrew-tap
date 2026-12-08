@@ -1,8 +1,8 @@
 class Finetype < Formula
   desc "Semantic type classifier for data profiling — detects data types from raw strings"
-  homepage "https://meridian.online/projects/finetype/"
+  homepage "https://meridian.online/docs/finetype"
   license "MIT"
-  version "0.6.68"
+  version "0.6.69"
 
   # Hard runtime dependency (choice 0100): profile + validate shell out
   # to the duckdb CLI for all CSV/Parquet ingestion.
@@ -10,21 +10,21 @@ class Finetype < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/meridian-online/finetype/releases/download/v0.6.68/finetype-v0.6.68-aarch64-apple-darwin.tar.gz"
-      sha256 "d245f8fb871995cc04daef240ca8a9cb5ca111743207914d9dc9f164370fe69b"
+      url "https://github.com/meridian-online/finetype/releases/download/v0.6.69/finetype-v0.6.69-aarch64-apple-darwin.tar.gz"
+      sha256 "290520d522dcd0ce8a744aff4ec3dbfa646c0e34cd19292abe65e28e928a0242"
     else
-      url "https://github.com/meridian-online/finetype/releases/download/v0.6.68/finetype-v0.6.68-x86_64-apple-darwin.tar.gz"
-      sha256 "b26b7bf93d09169661e4ed0e7e2820ed0afa0faa8eb062b61d505096751e27c8"
+      url "https://github.com/meridian-online/finetype/releases/download/v0.6.69/finetype-v0.6.69-x86_64-apple-darwin.tar.gz"
+      sha256 "6934e5fc1b2540e8899fa533d3b3a160c706c97595cfa9e09a010feaf7baab59"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/meridian-online/finetype/releases/download/v0.6.68/finetype-v0.6.68-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ef897da7e7c19d482ca947c86d1956ee408e73798807f2016c1c2f5e33abc1f3"
+      url "https://github.com/meridian-online/finetype/releases/download/v0.6.69/finetype-v0.6.69-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0461f1c235bdb9d3c70a6a16a52a862775e30898187a14260100764e973b04e0"
     else
-      url "https://github.com/meridian-online/finetype/releases/download/v0.6.68/finetype-v0.6.68-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f7ed2f9229d573f9e7031e41277199c331ced23d7936532a16edb15acc7a432b"
+      url "https://github.com/meridian-online/finetype/releases/download/v0.6.69/finetype-v0.6.69-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cbedcf161fdfb22f8eb9b20ad16aeab33e6c716f0f8f269dff81d15268ccacdd"
     end
   end
 
