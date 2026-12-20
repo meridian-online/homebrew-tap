@@ -1,17 +1,17 @@
 cask "brightfield" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.9"
-  sha256 arm:   "346b95d2b7bb16a647d7416852a537d3ca16b06e26e9a25da231aa27bc043486",
-         intel: "55a05d548f3737d0423e44e329780e7360d2f3f033d377bbb28c6689f87c3158"
+  version "0.1.10"
+  sha256 arm:   "4d4ad88d1231657929760bc03f7e7e0a53ecdce3d89e3a7f1188a9c97edf67f9",
+         intel: "3ebe50cebc13164225a71c491399053aea7af7a578a882e62ff7aeeafb317079"
 
   url "https://github.com/meridian-online/brightfield/releases/download/v#{version}/brightfield-v#{version}-#{arch}-apple-darwin.dmg"
   name "Brightfield"
   desc "Grammar-of-graphics renderer for Meridian data"
   homepage "https://meridian.online/brightfield"
 
-  # Every release so far is a GitHub prerelease, which the GitHub strategies
-  # skip; the releases feed lists them all.
+  # The releases feed lists every release, pre-release or full. Releases
+  # before 0.1.9 were pre-releases, which the GitHub strategies skip.
   livecheck do
     url "https://github.com/meridian-online/brightfield/releases.atom"
     strategy :page_match
