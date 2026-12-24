@@ -21,7 +21,7 @@ brew install meridian-online/tap/brightfield
 
 | Package | Kind | Description |
 |---|---|---|
-| [finetype](https://github.com/meridian-online/finetype) | formula | Semantic type classifier for data profiling — detects 151 data types from raw strings |
+| [finetype](https://github.com/meridian-online/finetype) | formula | Semantic type classifier for data profiling: names the type of a value or a column of raw strings |
 | [brightfield](https://github.com/meridian-online/brightfield) | cask | Grammar-of-graphics renderer for Meridian data (macOS only) |
 
 ## Brightfield is a cask
